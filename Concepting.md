@@ -4,4 +4,3 @@ _You show you can convert a problem or opportunity into multiple smart mobile co
 ## Possible Products
 * Persona's
 * Scenario/Storyboard
-* MoSCoW
