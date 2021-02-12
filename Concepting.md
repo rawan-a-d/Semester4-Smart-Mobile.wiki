@@ -2,14 +2,14 @@
 ### Brain writing (https://toolkits.dss.cloud/design/method-card/brain-writing-2/) 
 
 * Network for companies/employees: 
-Register companies who are interested in meeting new people. 
-Users who are interested in expanding their network, can create a new account in the App. 
-Users can specify the fields they are interested in. 
-User can connect with one of the company's employee, if they like it. 
+..* Register companies who are interested in meeting new people. 
+..* Users who are interested in expanding their network, can create a new account in the App. 
+..* Users can specify the fields they are interested in. 
+..* User can connect with one of the company's employee, if they like it. 
  
 * Lunch and Meet (universities and companies): 
-Organize events in schools (MBO, HBO, University). 
-Register companies who are interested in attending the event.	 
+..* Organize events in schools (MBO, HBO, University). 
+..* Register companies who are interested in attending the event.	 
  
 * Online meetup: 
 Organize events online for a specific field. 
