@@ -2,36 +2,36 @@
 ### Brain writing (https://toolkits.dss.cloud/design/method-card/brain-writing-2/) 
 
 * Network for companies/employees: 
-... Register companies who are interested in meeting new people. 
-... Users who are interested in expanding their network, can create a new account in the App. 
-... Users can specify the fields they are interested in. 
-... User can connect with one of the company's employee, if they like it. 
+1. Register companies who are interested in meeting new people. 
+2. Users who are interested in expanding their network, can create a new account in the App. 
+3. Users can specify the fields they are interested in. 
+4. User can connect with one of the company's employee, if they like it. 
  
 * Lunch and Meet (universities and companies): 
-..* Organize events in schools (MBO, HBO, University). 
-..* Register companies who are interested in attending the event.	 
+1. Organize events in schools (MBO, HBO, University). 
+2. Register companies who are interested in attending the event.	 
  
 * Online meetup: 
-Organize events online for a specific field. 
-Register users who want to attend. 
-Have 10 mins meetings for 2 users. 
-At the end, users can indicate if they want to stay in touch or not. 
+1. Organize events online for a specific field. 
+2. Register users who want to attend. 
+3. Have 10 mins meetings for 2 users. 
+4. At the end, users can indicate if they want to stay in touch or not. 
  
 * Pay it forward: 
-User posts that he/she needs help. 
-Other users get notified. 
-They reply to him/her if they can help. 
-User indicates if it was helpful (or report if not appropriate). 
-User has to help 3 people. 
-The more a user helps the more he reaches people. 
-To find people who need help, you can find 3 random people in the home page. 
-Whenever a user helps another, he sees an encouraging gif. 
-Users can see the number of people who other users helped. 
+1. User posts that he/she needs help. 
+2. Other users get notified. 
+3. They reply to him/her if they can help. 
+4. User indicates if it was helpful (or report if not appropriate). 
+5. User has to help 3 people. 
+6. The more a user helps the more he reaches people. 
+7. To find people who need help, you can find 3 random people in the home page. 
+8. Whenever a user helps another, he sees an encouraging gif. 
+9. Users can see the number of people who other users helped. 
 
 * Network for gemeentes/companies to organize events: 
-Register companies who are interested in attending the event. 
-Users can register themselves to attend to a specific event. 
-After the meeting, users can decide if they want to add their network or not. 
+1. Register companies who are interested in attending the event. 
+2. Users can register themselves to attend to a specific event. 
+3. After the meeting, users can decide if they want to add their network or not. 
 
 
 ### Persona's
