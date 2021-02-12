@@ -3,7 +3,7 @@
 [https://marvelapp.com/prototype/609e5ed]
 
 ![Signup1]
-++(uploads/3849348d44d7c171b569a46aa3adab1d/Signup1.PNG)
+(uploads/3849348d44d7c171b569a46aa3adab1d/Signup1.PNG)
 ![Signup2](uploads/7429a50f9554b1fcb3d0aac463b75b49/Signup2.PNG)
 ![Home1](uploads/494f72cb9f7be76c6e5cd025fe8aa56c/Home1.PNG)
 ![Home2](uploads/0a03f86e8904a95c150baba3548113ca/Home2.PNG)
