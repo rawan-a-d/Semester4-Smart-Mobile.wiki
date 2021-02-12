@@ -1,4 +1,4 @@
-## Ideation
+# Ideation
 ### Brain writing (https://toolkits.dss.cloud/design/method-card/brain-writing-2/) 
 
 * Network for companies/employees: 
