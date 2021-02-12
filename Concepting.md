@@ -1,5 +1,5 @@
 # Empathize
-Our Persona John's characteristics, goals, problems:
+Our Persona John's characteristics, goals and problems:
 * Young. 
 * Good income. 
 * Works in finance/insurance, competitive industry. 
