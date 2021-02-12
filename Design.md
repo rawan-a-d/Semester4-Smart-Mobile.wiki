@@ -1,6 +1,8 @@
 ## Possible Products
 
-* Paper prototype
+* Paper prototype:
+
+[https://marvelapp.com/prototype/609e5ed]
 
 ![Signup1](uploads/0c2204a7bbd3fc116463cd057d5acc3b/Signup1.PNG)
 
@@ -19,7 +21,9 @@
 ![MyList](uploads/7d3dd81d0a03e7731bb41929af796f67/MyList.PNG)
 
 
-* User test plan
+* Adobe XD prototype:
+
+[https://xd.adobe.com/view/f3ffb816-f0e4-430c-bc87-309392852a36-a6ac/?fullscreen]
 
 ![signup1](uploads/d4e4748cd3dbb88fa9e9fb8f55b04942/signup1.PNG)
 
