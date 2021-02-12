@@ -1,8 +1,12 @@
 # Welcome
 Welcome to my portfolio. It will include all the (research) products I created:
-* [Pressure Cooker, Pay It Forward] (Pay-It-Forward)
+* [Pressure Cooker / Pay It Forward] (Pay-It-Forward)
 
-
+* [Problem definition / Concepting](Concepting)
+* [Mobile User Experience / Interaction Design](Design)
+* [Mobile Software](Software)
+* [Mobile Hardware](Hardware)
+* [Professional Skills](Professional-skills)
 Make sure that for each research/product you add:
 * Context - Why did you do this?
 * Method (see [CMD-methods](https://cmdmethods.nl/) and [ICT research methods](http://ictresearchmethods.nl/Methods) + specifics for your research) - How did you do this?
