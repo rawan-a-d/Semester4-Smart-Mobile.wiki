@@ -1,7 +1,9 @@
-# Prototype:
 * Paper prototype
+
 [https://marvelapp.com/prototype/609e5ed]
-![Signup1](uploads/3849348d44d7c171b569a46aa3adab1d/Signup1.PNG)
+
+![Signup1]
+(uploads/3849348d44d7c171b569a46aa3adab1d/Signup1.PNG)
 ![Signup2](uploads/7429a50f9554b1fcb3d0aac463b75b49/Signup2.PNG)
 ![Home1](uploads/494f72cb9f7be76c6e5cd025fe8aa56c/Home1.PNG)
 ![Home2](uploads/0a03f86e8904a95c150baba3548113ca/Home2.PNG)
@@ -11,7 +13,9 @@
 ![MyList](uploads/d196a68af3bec5dbea72c7498aea53df/MyList.PNG)
 
 * Adobe XD prototype
+
 [https://xd.adobe.com/view/f3ffb816-f0e4-430c-bc87-309392852a36-a6ac/?fullscreen]
+
 ![signup1](uploads/392c2f637de2872293f5c164ce43a771/signup1.PNG)
 ![signup2](uploads/e7167b9f48d9209822dc1001a2e7561f/signup2.PNG)
 ![home1](uploads/50d4efd748f29d16429f21741462dcd6/home1.PNG)
