@@ -4,14 +4,3 @@ Welcome to my portfolio. It will include all the (research) products I created:
 * [Android / pro](Week2)
 * [IOS / pro](Week6)
 * [PWD / pro](Week10)
-
-Make sure that for each research/product you add:
-* Context - Why did you do this?
-* Method (see [CMD-methods](https://cmdmethods.nl/) and [ICT research methods](http://ictresearchmethods.nl/Methods) + specifics for your research) - How did you do this?
-* The results and product itself - What was came out of it?
-* Conclusion - What does this mean for the other things you do?
-
-Finally add a [reading guide](Reading-Guide) in which you describe the process you went through in short. Show your audience where they can find your best work.
-
-# Introduction
-Use this (home) page for a little introduction. A good introduction often contains a why, what and how of the portfolio. Include at least a link to your reading guide.
