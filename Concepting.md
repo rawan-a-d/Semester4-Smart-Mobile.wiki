@@ -3,7 +3,7 @@
 
 * Network for companies/employees: 
 
-...1. Register companies who are interested in meeting new people. 
+... 1. Register companies who are interested in meeting new people. 
 2. Users who are interested in expanding their network, can create a new account in the App. 
 3. Users can specify the fields they are interested in. 
 4. User can connect with one of the company's employee, if they like it. 
