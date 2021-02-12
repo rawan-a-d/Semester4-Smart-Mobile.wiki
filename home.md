@@ -1,15 +1,6 @@
-# TL;DR
-* Add your products to the learning outcomes
-* Write a [reading guide](Reading-Guide)
-* Write an introduction
-
 # Welcome
-Welcome to this example portfolio. In your portfolio you should put the (research) products you create, divided over the different learning outcomes:
-* [Problem definition / Concepting](Concepting)
-* [Mobile User Experience / Interaction Design](Design)
-* [Mobile Software](Software)
-* [Mobile Hardware](Hardware)
-* [Professional Skills](Professional-skills)
+Welcome to my portfolio. It will include all the (research) products I created:
+* [Pressure Cooker, Pay It Forward]
 
 Make sure that for each research/product you add:
 * Context - Why did you do this?
