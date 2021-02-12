@@ -1,7 +1,4 @@
-## Learning outcome
-_You translate concepts into user friendly designs and validate these designs through user tested iterations._
-
-## Possible Products
+# Prototype:
 * Paper prototype
 [https://marvelapp.com/prototype/609e5ed]
 ![Signup1](uploads/3849348d44d7c171b569a46aa3adab1d/Signup1.PNG)
@@ -23,5 +20,3 @@ _You translate concepts into user friendly designs and validate these designs th
 ![gif](uploads/235a8de8a852af02ef41c11f8e27b2bd/gif.PNG)
 ![post](uploads/7097965900b3609c7b79f992637c9c14/post.PNG)
 ![list](uploads/72b005470834f6f0628ca16d949e1d74/list.PNG)
-
-* User test plan
