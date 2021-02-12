@@ -1,4 +1,21 @@
-# Ideation
+# Empathize
+Our Persona John's characteristics, goals, problems:
+* Young. 
+* Good income. 
+* Works in finance/insurance, competitive industry. 
+* Somewhat familiar with technology and uses internet daily. 
+* Doesn’t have a lot of free time, because of kids. 
+* Student. 
+* Native English speaker. 
+* Lives in suburbs. 
+* Likes to network and would like to expand his network as it is important for his future. 
+
+
+# Define
+Users between 18 and 55 would like to expand their network and meet new people who can further enhance their career without worrying about scammers.
+
+
+# Ideate
 ### Brain writing (https://toolkits.dss.cloud/design/method-card/brain-writing-2/) 
 
 * Network for companies/employees: 
@@ -37,6 +54,7 @@
 ### Persona's
 
 [Ambitious_corporate_warrior_John.pdf](uploads/78accf03409851e3f98185fa7747b8db/Ambitious_corporate_warrior_John.pdf)
+
 
 ### Scenario/Storyboard
 * Look for a job:	 
