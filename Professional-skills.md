@@ -2,6 +2,8 @@
 
 Ranim worked hard, participated in the meetings, came up with some really cool ideas and she and I split the work equally.
 
+Rawan worked hard to finish everything on time and before the deadline. She came up with the poster design and how to arrange information in it. Also, if she did not watch the pay it forward movie, we would have a classic idea for our prototype.
+
 
 # Self assessment
 
