@@ -1,4 +1,4 @@
-## Possible Products
+# Prototype
 
 * ### Paper prototype:
 
