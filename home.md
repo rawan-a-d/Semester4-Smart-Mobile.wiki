@@ -1,6 +1,6 @@
 # Welcome
 Welcome to my portfolio. It will include all the (research) products I created:
-* [Pressure Cooker / Pay It Forward] (Pay-It-Forward)
+* [Pressure Cooker / Pay It Forward](Pay-It-Forward)
 
 * [Problem definition / Concepting](Concepting)
 * [Mobile User Experience / Interaction Design](Design)
