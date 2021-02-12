@@ -1,9 +1,9 @@
 ## Possible Products
-* ### Persona's
+### Persona's
 
 [Ambitious_corporate_warrior_John.pdf](uploads/78accf03409851e3f98185fa7747b8db/Ambitious_corporate_warrior_John.pdf)
 
-* ### Scenario/Storyboard
+### Scenario/Storyboard
 * Look for a job:	 
 1. User holding his mobile to look for a job. 
 2. User gets notified that he got a response. 
