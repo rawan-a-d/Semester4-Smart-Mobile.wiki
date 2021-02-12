@@ -1,6 +1,6 @@
 ## Possible Products
 
-*### Paper prototype:
+* ### Paper prototype:
 
 [https://marvelapp.com/prototype/609e5ed]
 
