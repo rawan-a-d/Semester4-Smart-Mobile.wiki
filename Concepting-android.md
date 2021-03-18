@@ -21,7 +21,7 @@ With his illness and his children occasional sickness, it’s sometimes difficul
 # Ideate
 ### Brain writing (https://toolkits.dss.cloud/design/method-card/brain-writing-2/) 
 
-* _Diet_**
+* **_Diet_**
 1. Food per diet: 
   * Users can search for recipes based on their diet (plant based, vegan, vegetarian...) 
   * Recipes by person/day to minimize waste. 
@@ -36,7 +36,7 @@ With his illness and his children occasional sickness, it’s sometimes difficul
   * Reminders after few days.
 
 
-* _Sport_**
+* **_Sport_**
 1. Doing exercises: 
   * Users can exercise for a limited amount of time. 
   * Sensor. 
@@ -54,7 +54,7 @@ With his illness and his children occasional sickness, it’s sometimes difficul
   * Camera.
 
 
-* _Health information_**
+* **_Health information_**
 1. Correct the incorrect information about health:  
   * Users can indicate their locations to get info based on their region. 
   * GPS. 
@@ -64,7 +64,7 @@ With his illness and his children occasional sickness, it’s sometimes difficul
   * GPS. 
  
 
-* _Telemedicine_**
+* **_Telemedicine_**
 1. Adding assigned doctors as contact: 
   * Users will have their doctors on the app as contact. 
   * Users can call doctors when they feel unwell. 
