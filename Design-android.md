@@ -6,6 +6,7 @@
 
 ![login](uploads/f7a4767d2e5068b9d63545baf49cc2f3/login.PNG)
 
+1. Patient
 ![home](uploads/560f228cc51f16b4696f8532f3823b75/home.PNG)
 
 ![choose_profiles](uploads/106878de7ef17e073f8e373fdcb2910f/choose_profiles.PNG)
@@ -16,19 +17,26 @@
 
 ![medicines_qr_code](uploads/cca6d22521cdf24dbbde6311c817a2d2/medicines_qr_code.png)
 
-![add_medicine](uploads/5627b2b39b3a6f4d189dd5945cb93d1a/add_medicine.png)
 
-![add_medicine2](uploads/449d5b7f7c032e985152e1d381c8b323/add_medicine2.png)
+2. Pharmacist
+![add_medicine](uploads/142e05a1eb3a0986c48454fedc5a12da/add_medicine.png)
 
-![add_medicine3](uploads/c653968256bbf4e43f2b7a56a526b5c5/add_medicine3.png)
+![add_medicine2](uploads/153d4f27a8f5b90b64b81574c4f076d5/add_medicine2.png)
 
-![add_medicine4](uploads/6dc5d18fca1438ef6f11749b3de1128b/add_medicine4.png)
+![add_medicine3](uploads/36bc59b0ccbf72c40250cf6563bc88e0/add_medicine3.png)
 
-![add_medicine5](uploads/ed7302a7ed8700d227438d24c5b3a9bd/add_medicine5.png)
+![add_medicine4](uploads/805064b096c12131fc3ae40cb0b5f781/add_medicine4.png)
 
-![scanner1](uploads/fc7f15f527a7cef7333f7407b7d6629d/scanner1.png)
+![add_medicine5](uploads/47428c254610d1b777c28b9390d983ef/add_medicine5.png)
 
-![scanner_result](uploads/222ea496766738a15ae024b54f0ab9ad/scanner_result.png)
+![scanner](uploads/6518fa8c9aeb4ba1f093d6e1b40c367b/scanner.png)
 
-![scanner_result_delivery](uploads/4509998f3102e425fa132f9999bf923c/scanner_result_delivery.png)
+![scanner_result](uploads/e0760a802953f8c51550b15a3399a6c4/scanner_result.png)
 
+
+3. Courier
+![location_nearby](uploads/51cb732b61e328e1f8bdef7a2f940163/location_nearby.png)
+
+![scanner_result_delivery](uploads/4bf084083fe34032f69b0a9ed21cc2d4/scanner_result_delivery.png)
+
+![scanner2](uploads/1afcbdf83970955b3c1af20c124475da/scanner2.png)
