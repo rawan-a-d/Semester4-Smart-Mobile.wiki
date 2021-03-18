@@ -23,9 +23,9 @@ With his illness and his children occasional sickness, it’s sometimes difficul
 
 * Diet:
 1. Food per diet: 
-  - Users can search for recipes based on their diet (plant based, vegan, vegetarian...) 
-  - Recipes by person/day to minimize waste. 
-  - Camera. 
+  ⋅⋅* Users can search for recipes based on their diet (plant based, vegan, vegetarian...) 
+  ⋅⋅* Recipes by person/day to minimize waste. 
+  ⋅⋅* Camera. 
 2. Look for food based on your diet:
   * Users can search for shops nearby (GPS) which sell a specific product (https://www.youtube.com/watch?v=NfF2_tr35SU).
   * Scan products barcode. 
