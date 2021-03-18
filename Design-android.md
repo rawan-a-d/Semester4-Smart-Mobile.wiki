@@ -18,8 +18,15 @@
 
 ![medicines_qr_code](uploads/cca6d22521cdf24dbbde6311c817a2d2/medicines_qr_code.png)
 
+2. Courier
 
-2. Pharmacist
+![location_nearby](uploads/51cb732b61e328e1f8bdef7a2f940163/location_nearby.png)
+
+![scanner_result_delivery](uploads/4bf084083fe34032f69b0a9ed21cc2d4/scanner_result_delivery.png)
+
+![scanner2](uploads/1afcbdf83970955b3c1af20c124475da/scanner2.png)
+
+3. Pharmacist
 
 ![add_medicine](uploads/142e05a1eb3a0986c48454fedc5a12da/add_medicine.png)
 
@@ -35,12 +42,4 @@
 
 ![scanner_result](uploads/ac8996ed4a4705e77815421f03e22140/scanner_result.png)
 
-
-3. Courier
-
-![location_nearby](uploads/51cb732b61e328e1f8bdef7a2f940163/location_nearby.png)
-
-![scanner_result_delivery](uploads/4bf084083fe34032f69b0a9ed21cc2d4/scanner_result_delivery.png)
-
-![scanner2](uploads/1afcbdf83970955b3c1af20c124475da/scanner2.png)
 
