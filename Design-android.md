@@ -7,6 +7,7 @@
 ![login](uploads/f7a4767d2e5068b9d63545baf49cc2f3/login.PNG)
 
 1. Patient
+
 ![home](uploads/560f228cc51f16b4696f8532f3823b75/home.PNG)
 
 ![choose_profiles](uploads/106878de7ef17e073f8e373fdcb2910f/choose_profiles.PNG)
@@ -19,6 +20,7 @@
 
 
 2. Pharmacist
+
 ![add_medicine](uploads/142e05a1eb3a0986c48454fedc5a12da/add_medicine.png)
 
 ![add_medicine2](uploads/153d4f27a8f5b90b64b81574c4f076d5/add_medicine2.png)
@@ -35,6 +37,7 @@
 
 
 3. Courier
+
 ![location_nearby](uploads/51cb732b61e328e1f8bdef7a2f940163/location_nearby.png)
 
 ![scanner_result_delivery](uploads/4bf084083fe34032f69b0a9ed21cc2d4/scanner_result_delivery.png)
