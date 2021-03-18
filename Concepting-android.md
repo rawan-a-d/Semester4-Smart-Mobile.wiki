@@ -21,33 +21,40 @@ With his illness and his children occasional sickness, it’s sometimes difficul
 # Ideate
 ### Brain writing (https://toolkits.dss.cloud/design/method-card/brain-writing-2/) 
 
-* __Diet__
+* _Diet_**
 1. Food per diet: 
-  ⋅⋅* Users can search for recipes based on their diet (plant based, vegan, vegetarian...) 
-  ⋅⋅* Recipes by person/day to minimize waste. 
-  ⋅⋅* Camera. 
+  * Users can search for recipes based on their diet (plant based, vegan, vegetarian...) 
+  * Recipes by person/day to minimize waste. 
+  * Camera. 
+
 2. Look for food based on your diet:
   * Users can search for shops nearby (GPS) which sell a specific product (https://www.youtube.com/watch?v=NfF2_tr35SU).
-  * Scan products barcode. 
+  * Scan products barcode.
+
 3. Medical condition natural remedies:
   * Users can describe their symptoms and the app would suggest a natural remedy or ask them to get in touch with a doctor. 
   * Reminders after few days.
 
-* __Sport__
+
+* _Sport_**
 1. Doing exercises: 
   * Users can exercise for a limited amount of time. 
   * Sensor. 
-  * Find not crowded/busy places. 
+  * Find not crowded/busy places.
+ 
 2. Adding people: 
   * Users can add interesting people to compete with. 
+
 3. Create groups: 
   * Users can add themselves to a group to exercise together. 
+
 4. Live sport: 
   * Coaches can do live exercises. 
   * Other users can join. 
   * Camera.
 
-* Health information
+
+* _Health information_**
 1. Correct the incorrect information about health:  
   * Users can indicate their locations to get info based on their region. 
   * GPS. 
@@ -56,15 +63,17 @@ With his illness and his children occasional sickness, it’s sometimes difficul
   * Users can use the app to search for health information. 
   * GPS. 
  
-* Telemedicine
+
+* _Telemedicine_**
 1. Adding assigned doctors as contact: 
   * Users will have their doctors on the app as contact. 
   * Users can call doctors when they feel unwell. 
   * Users can write their symptoms beside calling their doctor. 
   * Users can use their camera to show their doctor their condition. 
   * Users can see the results of their medical tests, X-ray results… 
+
 2. Medical Updates and Reminders: 
-  All users: 
+All users: 
   * Login. 
 
 Patient: 
