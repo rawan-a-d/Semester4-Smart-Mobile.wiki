@@ -43,3 +43,5 @@
 ![scanner_result_delivery](uploads/4bf084083fe34032f69b0a9ed21cc2d4/scanner_result_delivery.png)
 
 ![scanner2](uploads/1afcbdf83970955b3c1af20c124475da/scanner2.png)
+
+![scanner_result](uploads/ac8996ed4a4705e77815421f03e22140/scanner_result.png)
