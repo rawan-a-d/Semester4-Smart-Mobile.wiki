@@ -101,8 +101,8 @@ Pharmacist:
 
 ### Scenario/Storyboard
 * Patient:
-![alt text](uploads/a63cfb3bff73ae08453aae3ff6e69715/Patient.jpeg "Patient")
+![Patient](uploads/a63cfb3bff73ae08453aae3ff6e69715/Patient.jpeg "Patient")
 
 
 * Pharmacist: 
-![alt text](uploads/a0fe52c04ebf3c21d682772708bf2958/Pharmacist.jpeg "Pharmacist")
+![Pharmacist](uploads/a0fe52c04ebf3c21d682772708bf2958/Pharmacist.jpeg "Pharmacist")
