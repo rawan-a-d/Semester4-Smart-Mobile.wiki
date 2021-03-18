@@ -21,7 +21,8 @@ With his illness and his children occasional sickness, it’s sometimes difficul
 # Ideate
 ### Brain writing (https://toolkits.dss.cloud/design/method-card/brain-writing-2/) 
 
-* Diet:
+* Diet
+---
 1. Food per diet: 
   ⋅⋅* Users can search for recipes based on their diet (plant based, vegan, vegetarian...) 
   ⋅⋅* Recipes by person/day to minimize waste. 
@@ -33,33 +34,58 @@ With his illness and his children occasional sickness, it’s sometimes difficul
   * Users can describe their symptoms and the app would suggest a natural remedy or ask them to get in touch with a doctor. 
   * Reminders after few days.
 
+* Sport
+---
+1. Doing exercises: 
+  * Users can exercise for a limited amount of time. 
+  * Sensor. 
+  * Find not crowded/busy places. 
+2. Adding people: 
+  * Users can add interesting people to compete with. 
+3. Create groups: 
+  * Users can add themselves to a group to exercise together. 
+4. Live sport: 
+  * Coaches can do live exercises. 
+  * Other users can join. 
+  * Camera.
 
+* Health information
+---
+1. Correct the incorrect information about health:  
+  * Users can indicate their locations to get info based on their region. 
+  * GPS. 
+2. Daily health information: 
+  * Users receive daily health information. 
+  * Users can use the app to search for health information. 
+  * GPS. 
  
-* Lunch and Meet (universities and companies): 
-1. Organize events in schools (MBO, HBO, University). 
-2. Register companies who are interested in attending the event.	 
- 
-* Online meetup: 
-1. Organize events online for a specific field. 
-2. Register users who want to attend. 
-3. Have 10 mins meetings for 2 users. 
-4. At the end, users can indicate if they want to stay in touch or not. 
- 
-* Pay it forward: 
-1. User posts that he/she needs help. 
-2. Other users get notified. 
-3. They reply to him/her if they can help. 
-4. User indicates if it was helpful (or report if not appropriate). 
-5. User has to help 3 people. 
-6. The more a user helps the more he reaches people. 
-7. To find people who need help, you can find 3 random people in the home page. 
-8. Whenever a user helps another, he sees an encouraging gif. 
-9. Users can see the number of people who other users helped. 
+* Telemedicine
+---
+1. Adding assigned doctors as contact: 
+  * Users will have their doctors on the app as contact. 
+  * Users can call doctors when they feel unwell. 
+  * Users can write their symptoms beside calling their doctor. 
+  * Users can use their camera to show their doctor their condition. 
+  * Users can see the results of their medical tests, X-ray results… 
+2. Medical Updates and Reminders: 
+  All users: 
+  * Login. 
 
-* Network for gemeentes/companies to organize events: 
-1. Register companies who are interested in attending the event. 
-2. Users can register themselves to attend to a specific event. 
-3. After the meeting, users can decide if they want to add their network or not. 
+Patient: 
+  * View all medicines’ details in list (name, dose, prescription). 
+  * See a new medicine with QR code. 
+  * Go to pharmacy to pick it up and show the QR code. 
+  * View calendar/timeline (medicine name, what time, dose). 
+  * Choose profile. 
+
+Courier: 
+  * Scan QR code. 
+  * Get notified when arriving at patients’ houses. 
+
+Pharmacist: 
+  * Add medicine/user details. 
+  * Scan QR code. 
+  * Give user the medicine. 
 
 
 
