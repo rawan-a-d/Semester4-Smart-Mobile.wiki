@@ -1,4 +1,4 @@
-In this phase I worked with Kotlin to build Android apps, and used Firebase Firestore NoSQL Cloud Database to store the date. 
+In this phase I worked with Kotlin to build Android apps, and used Firebase Firestore NoSQL Cloud Database to store the data. 
 
 I worked on the login where I used Firebase Authentication and Shared Preferences to save details about the user and selected profile.
 
