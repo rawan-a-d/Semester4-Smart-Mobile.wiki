@@ -16,4 +16,3 @@ Link to the final prototype from page 7:
 
 ![task_details](uploads/c282ba355eba31d37036db7d02ec3a1d/task_details.png)
 
-
