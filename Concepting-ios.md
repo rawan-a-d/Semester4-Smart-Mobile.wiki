@@ -11,6 +11,7 @@ Our Persona (Kara):
 * Native English speaker. 
 * Single. 
 * Studying digital marketing. 
+
 [Energetic_Millennial_Kara.pdf](uploads/e9ba79187041ce49dc5663bf41d9bcf3/Energetic_Millennial_Kara.pdf)
 
 
@@ -21,7 +22,7 @@ She is very busy, between her study and work, she has a lot of deadlines and tas
 
 
 # Application's idea
-Task management (personal and work:
+Task management (personal and work):
 * User can add a task (title, description?, deadline?, priority). 
 * User can assign a task to a member. 
 * User gets notified when a deadline is coming up. 
