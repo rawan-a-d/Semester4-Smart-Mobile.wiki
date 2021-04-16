@@ -18,4 +18,4 @@ I mainly worked on ContentView and TaskItemView.
 
 
 and a short video to demonstrate it:
-*******
+https://www.youtube.com/watch?v=OElayAr8rMg
