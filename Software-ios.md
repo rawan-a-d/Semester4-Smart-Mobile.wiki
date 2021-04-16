@@ -14,7 +14,14 @@ I found iOS development to be somewhat easier than Android and you can accomplis
 Here is the link of our app:
 https://git.fhict.nl/I344446/cotask
 
-I mainly worked on ContentView and TaskItemView.
+I mainly worked on the following:
+- ContentView (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Views/ContentView.swift)
+- TaskItemView (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Views/TaskItemView.swift)
+- TaskDetailsView: Moving tasks between Today and Upcoming (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Views/TaskDetailsView.swift)
+- (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Models/Period.swift)
+- (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Resources/Shapes/HorizontalLineShape.swift)
+- (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Utilities/ViewModifiers/PrimaryButton.swift)
+- (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Utilities/Extensions/ColorExtension.swift)
 
 
 and a short video to demonstrate it:
