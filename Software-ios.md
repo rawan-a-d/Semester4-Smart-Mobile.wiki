@@ -13,6 +13,7 @@ I found iOS development to be somewhat easier than Android and you can accomplis
 
 Here is the link of our app:
 https://git.fhict.nl/I344446/cotask
+I mainly worked on ContentView and TaskItemView.
 
 and a short video to demonstrate it:
 *******
