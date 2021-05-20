@@ -1,5 +1,9 @@
 # Peer feedback
+Rawan worked on the home page and trips page. Also, she worked on the SOS voice activation for the hardware part. I am really impressed with the progress she made.
+Also, she tried to finalize her tasks on time and before our meeting with the client.
 
+Ranim worked hard as usual.
+She helped with the research, storyboard and prototype and did a really nice job on the implementation, the profile and guardian pages look really nice and just like our design.
 
 
 # Self assessment
