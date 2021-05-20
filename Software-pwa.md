@@ -33,5 +33,7 @@ I mainly worked on the following:
 
 (https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/navbar)
 
+
 and a short video to demonstrate it: 
+
 https://www.youtube.com/watch?v=Z9SsqM6Zpjk
