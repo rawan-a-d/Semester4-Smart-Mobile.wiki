@@ -20,25 +20,25 @@ Residents of Syria. 
 ### Inspiration: 
 Questions:
 
-How often do you travel? 
+* How often do you travel? 
 
-What transportation methods do you use (bus, taxi or personal car)? 
+* What transportation methods do you use (bus, taxi or personal car)? 
 
-How expensive is it to travel? 
+* How expensive is it to travel? 
 
-What kind of problems do you face while traveling? 
+* What kind of problems do you face while traveling? 
 
-How difficult is it to find transportation? 
+* How difficult is it to find transportation? 
 
-Do you feel safe while travelling? 
+* Do you feel safe while travelling? 
 
-Why do not you feel safe? 
+* Why do not you feel safe? 
 
-Do you use technology regularly? 
+* Do you use technology regularly? 
 
-Do you use any apps or websites to travel? 
+* Do you use any apps or websites to travel? 
 
-What apps or websites do you use? 
+* What apps or websites do you use? 
 
 
 Survey: 
