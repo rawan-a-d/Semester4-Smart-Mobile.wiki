@@ -1,14 +1,18 @@
 # Chosen topic: 
 Mobility.
+
 Safety. 
+
 
 
 # Our Persona (Haya):
 [persona_haya.pdf](uploads/896fc30d1a27efdcc4c7ca49827c9094/persona_haya.pdf)
 
 
+
 # Target Group:  
 Residents of Syria.  
+
 
 
 # Human Centered Design: 
@@ -37,7 +41,11 @@ Do you use any apps or websites to travel?
 What apps or websites do you use? 
 
 
-Survey: https://docs.google.com/forms/d/e/1FAIpQLSdWGxtqeSzafospb8Scx8wOa3bQUnO92IGYgGryYRtIy85HFQ/viewform?usp=sf_link
+Survey: 
+
+https://docs.google.com/forms/d/e/1FAIpQLSdWGxtqeSzafospb8Scx8wOa3bQUnO92IGYgGryYRtIy85HFQ/viewform?usp=sf_link
+
+
 
 
 ### Ideation:
@@ -62,4 +70,4 @@ Confirmation on arrival, if no confirmation, send message to emergency contacts.
 ### Storyboard:
 [where_to_now_mobility](uploads/64d6d579cdb14b6b3d7de11707b2668d/where_to_now_mobility.png)
 
-![where_to_now_safety](uploads/2520837cf55730b32f846ccd93e6333c/where_to_now_safety.png)
+[where_to_now_safety](uploads/120d08dd4f14f52569ce2c317f59255f/where_to_now_safety.png)
