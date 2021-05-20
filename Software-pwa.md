@@ -19,8 +19,11 @@ I mainly worked on the following:
 * Trips 
 
 (https://git.fhict.nl/I344446/wheretonow-server/-/blob/development/src/main/java/service/controller/TripController.java)
+
 (https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/home/trips)
+
 (https://git.fhict.nl/I344446/wheretonow-server/-/blob/development/src/main/java/service/repository/TripRepository.java)
+
 (https://git.fhict.nl/I344446/wheretonow-server/-/blob/development/src/main/java/service/resources/TripResources.java)
 
 * Navbar 
