@@ -68,6 +68,6 @@ Confirmation on arrival, if no confirmation, send message to emergency contacts.
 
 
 ### Storyboard:
-[where_to_now_mobility](uploads/64d6d579cdb14b6b3d7de11707b2668d/where_to_now_mobility.png)
+![where_to_now_mobility](uploads/64d6d579cdb14b6b3d7de11707b2668d/where_to_now_mobility.png)
 
-[where_to_now_safety](uploads/120d08dd4f14f52569ce2c317f59255f/where_to_now_safety.png)
+![where_to_now_safety](uploads/120d08dd4f14f52569ce2c317f59255f/where_to_now_safety.png)
