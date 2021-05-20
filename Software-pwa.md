@@ -12,8 +12,11 @@ I mainly worked on the following:
 * Home 
 
 (https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/home)
+
 (https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/home/search-trip)
+
 (https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/home/trips)
+
 (https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/sos)
 
 * Trips 
@@ -27,6 +30,7 @@ I mainly worked on the following:
 (https://git.fhict.nl/I344446/wheretonow-server/-/blob/development/src/main/java/service/resources/TripResources.java)
 
 * Navbar 
+
 (https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/navbar)
 
 and a short video to demonstrate it: 
