@@ -1,6 +1,6 @@
 In this phase I worked with Swift to build iOS apps, and used Core Data to store the data. 
 
-I worked on the home page where a user can see a list of the tasks he needs to do organised into two categories (today and upcoming) along with their priority.
+I worked on the home page where a user can see a list of the tasks he needs to do organized into two categories (today and upcoming) along with their priority.
 I also helped Ranim with the audio listing of tasks which was quite interesting.
 
 It was difficult to create two swipe buttons to delete and mark task as done as there was no way in Swift to do it therefore it had to be custom, I tired many examples until one of them worked.
