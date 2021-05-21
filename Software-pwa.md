@@ -44,7 +44,7 @@ User Data Transfer Object class (https://git.fhict.nl/I407847/wheretonow/-/blob/
 Navbar (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/navbar)
 
 
-* Services and Routing
+* Services and Routing:
 
 Data service (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/services/data)
 
