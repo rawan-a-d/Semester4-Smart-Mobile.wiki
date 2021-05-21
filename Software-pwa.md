@@ -3,37 +3,65 @@ In this phase I worked with Angular for the frontend and Java for the backend.
 I worked on the home page and trips pages and the navbar and the SOS both button and voice activation.
 SOS voice command was a bit tricky as I had to find a suitable library, I had to try many until I got one working.
 
-Here is the links of our app: 
+### Links of our app: 
 https://git.fhict.nl/I407847/wheretonow 
 https://git.fhict.nl/I344446/wheretonow-server 
 
 
-I mainly worked on the following:
-* Home 
+### I mainly worked on the following:
+* Home:
 
-(https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/home)
+Home page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/home)
 
-(https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/home/search-trip)
+Search trip page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/home/search-trip)
 
-(https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/home/trips)
+Trips page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/home/trips)
 
-(https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/sos)
+SOS page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/sos)
 
-* Trips 
-
-(https://git.fhict.nl/I344446/wheretonow-server/-/blob/development/src/main/java/service/controller/TripController.java)
-
-(https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/home/trips)
-
-(https://git.fhict.nl/I344446/wheretonow-server/-/blob/development/src/main/java/service/repository/TripRepository.java)
-
-(https://git.fhict.nl/I344446/wheretonow-server/-/blob/development/src/main/java/service/resources/TripResources.java)
-
-* Navbar 
-
-(https://git.fhict.nl/I407847/wheretonow/-/tree/development/src/app/navbar)
+SOS confirmation page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/sos/sos-confirmation)
 
 
-### and a short video to demonstrate it: 
+* Trips:
+
+Trip Controller (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/controller/TripController.java)
+
+Trips page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/home/trips)
+
+Trip repository (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/TripRepository.java)
+
+Trip resources (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/resources/TripResources.java)
+
+Trip class (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/model/Trip.java)
+
+Trip class (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/classes/Trip.ts)
+
+User Data Transfer Object class (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/classes/DTO/UserDTO.ts)
+
+
+* Navbar:
+
+Navbar (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/navbar)
+
+
+* Services and Routing
+
+Data service (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/services/data)
+
+Trip service (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/services/trip)
+
+Voice recognition service (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/services/voice-recognition)
+
+Routing module (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/app-routing.module.ts)
+
+
+
+* JDBC repository (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/JDBCRepository.java)
+
+
+* Database Exception (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/WhereToNowDatabaseException.java)
+
+
+### A short video to demonstrate our app: 
 
 https://www.youtube.com/watch?v=Z9SsqM6Zpjk
