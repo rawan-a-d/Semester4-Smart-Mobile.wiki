@@ -9,7 +9,7 @@ https://git.fhict.nl/I344446/wheretonow-server
 
 
 ## I mainly worked on the following:
-* Home:
+### Home:
 
 Home page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/home)
 
@@ -22,7 +22,7 @@ SOS page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/sos)
 SOS confirmation page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/sos/sos-confirmation)
 
 
-* Trips:
+### Trips:
 
 Trip Controller (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/controller/TripController.java)
 
@@ -39,17 +39,17 @@ Trip class (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/classe
 User Data Transfer Object class (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/classes/DTO/UserDTO.ts)
 
 
-* Navbar:
+### Navbar:
 
 Navbar (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/navbar)
 
 
-* Not found:
+### Not found:
 
 Not found page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/not-found)
 
 
-* Services and Routing:
+### Services and Routing:
 
 Data service (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/services/data)
 
@@ -60,14 +60,14 @@ Voice recognition service (https://git.fhict.nl/I407847/wheretonow/-/tree/master
 Routing module (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/app-routing.module.ts)
 
 
-* Angular theme:
+### Angular theme:
 (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/theme.scss)
 
 
-* JDBC repository (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/JDBCRepository.java)
+### JDBC repository (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/JDBCRepository.java)
 
 
-* Database Exception (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/WhereToNowDatabaseException.java)
+### Database Exception (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/WhereToNowDatabaseException.java)
 
 
 ## A short video to demonstrate our app: 
