@@ -61,13 +61,18 @@ Routing module (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/ap
 
 
 ### Angular theme:
+
 (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/theme.scss)
 
 
-### JDBC repository (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/JDBCRepository.java)
+### JDBC repository 
+
+(https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/JDBCRepository.java)
 
 
-### Database Exception (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/WhereToNowDatabaseException.java)
+### Database Exception 
+
+(https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/WhereToNowDatabaseException.java)
 
 
 ## A short video to demonstrate our app: 
