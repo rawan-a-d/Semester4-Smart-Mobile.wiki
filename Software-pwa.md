@@ -75,6 +75,11 @@ Routing module (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/ap
 (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/WhereToNowDatabaseException.java)
 
 
+### Deployed web app
+
+(https://i407847.hera.fhict.nl/wheretonow/)
+
+
 ## A short video to demonstrate our app: 
 
 https://www.youtube.com/watch?v=Z9SsqM6Zpjk
