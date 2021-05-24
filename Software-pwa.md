@@ -2,6 +2,7 @@ In this phase I worked with Angular for the frontend and Java for the backend.
 
 I worked on the home page and trips pages and the navbar and the SOS both button and voice activation.
 SOS voice command was a bit tricky as I had to find a suitable library, I had to try many until I got one working.
+
 I also deployed the backend and database to Heroku, and the frontend to FileZilla.
 Working with Heroku was interesting but took some time as the documentation is confusing and the errors are not always clear but at the end I got it working.
 
