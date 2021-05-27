@@ -8,6 +8,7 @@ Working with Heroku was interesting but took some time as the documentation is c
 
 ## Links of our app: 
 https://git.fhict.nl/I407847/wheretonow 
+
 https://git.fhict.nl/I344446/wheretonow-server 
 
 
