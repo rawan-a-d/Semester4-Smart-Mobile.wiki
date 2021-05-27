@@ -49,10 +49,14 @@ Navbar (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/navbar)
 
 ### Not found:
 
+This page will be shown if the user requested a url which is not available
+
 Not found page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/not-found)
 
 
 ### Services and Routing:
+
+The services are responsible for contacting the server and getting the data back to the components
 
 Data service (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/services/data)
 
@@ -65,10 +69,14 @@ Routing module (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/ap
 
 ### Angular theme:
 
+A theme file is a Sass file that calls Angular Material Sass mixins to output color and typography CSS styles.
+
 (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/theme.scss)
 
 
 ### JDBC repository 
+
+Database connection class
 
 (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/JDBCRepository.java)
 
