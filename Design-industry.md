@@ -34,12 +34,6 @@ Link to the prototype:
 
 ![Desired_feeling_cheerful](uploads/80fc48f3d374a95ee5d8bea9e21c5767/Desired_feeling_cheerful.png)
 
-![Music_video_full_screen](uploads/dd24e5f8af3f25149a228bbfd787d676/Music_video_full_screen.png)
-
-![Music_video_no_info](uploads/cdae71c9a2928731b2c21b9523c0e33b/Music_video_no_info.png)
-
-![Music_video_with_info](uploads/2e596bfafe531f9f498682f639fc5a87/Music_video_with_info.png)
-
 ![Loading_Animation_start-end___1](uploads/d188bf30c4baa731e3d9ba265d4d530d/Loading_Animation_start-end___1.png)
 
 ![Loading_Animation_1___1](uploads/6279659fb4cb5d13303748da38e738c9/Loading_Animation_1___1.png)
@@ -64,14 +58,14 @@ Link to the prototype:
 
 ![Loading_Animation_11___1](uploads/e4e61c202a4bf9e7859901d1ed599605/Loading_Animation_11___1.png)
 
+![Music_video_no_info](uploads/cdae71c9a2928731b2c21b9523c0e33b/Music_video_no_info.png)
+
+![Music_video_with_info](uploads/2e596bfafe531f9f498682f639fc5a87/Music_video_with_info.png)
+
+![Music_video_full_screen](uploads/dd24e5f8af3f25149a228bbfd787d676/Music_video_full_screen.png)
+
 
 ![Desired_feeling_sad](uploads/d1968926c8fe041eae76f9cc969a5c2b/Desired_feeling_sad.png)
-
-![Music_video_full_screen_blue](uploads/d975748abb7771656e2f9c5a50d47a47/Music_video_full_screen_blue.png)
-
-![Music_video_no_info_blue](uploads/35069b5ddeb455d42136f1284203a6e0/Music_video_no_info_blue.png)
-
-![Music_video_with_info_blue](uploads/508393deb00a592718bc822c0aeae409/Music_video_with_info_blue.png)
 
 ![Loading_Animation_start-end](uploads/2a38419ca347fdf8a5aa5f539e57fabd/Loading_Animation_start-end.png)
 
@@ -97,10 +91,15 @@ Link to the prototype:
 
 ![Loading_Animation_11](uploads/2c185e4a4718f717292ed4c785ab5311/Loading_Animation_11.png)
 
+![Music_video_no_info_blue](uploads/35069b5ddeb455d42136f1284203a6e0/Music_video_no_info_blue.png)
 
+![Music_video_with_info_blue](uploads/508393deb00a592718bc822c0aeae409/Music_video_with_info_blue.png)
 
-![Profile_Version_2](uploads/c11191ffb1f8b29cd2b9fbd7e63a27f5/Profile_Version_2.png)
+![Music_video_full_screen_blue](uploads/d975748abb7771656e2f9c5a50d47a47/Music_video_full_screen_blue.png)
+
 
 ![Profile](uploads/4dc74e6aa9bbad3d4c9c9137cef4b5d9/Profile.png)
+
+![Profile_Version_2](uploads/c11191ffb1f8b29cd2b9fbd7e63a27f5/Profile_Version_2.png)
 
 ![Settings](uploads/46fd37b490b5d477d00c9941edb03172/Settings.png)
