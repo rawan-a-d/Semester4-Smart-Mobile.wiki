@@ -37,6 +37,7 @@ When an emotion is selected, it's highlighted by adding a shadow and adding a sm
 
 When the user is done with the selection, he/she can move to the next page (desired feeling) by pressing the confirm button.
 
+![mobile](uploads/5fcaf4140c8e5104b90522677938fdc1/mobile.png)
 
 * On Desktop and large screen
 
@@ -47,6 +48,8 @@ Choose one or more sub emotions.
 When an emotion is selected, it's highlighted by adding a shadow and adding a small circle of the category at the bottom of the screen so the user can keep track of what he/she selected.
 
 When the user is done with the selection, he/she can move to the next page (desired feeling) by pressing the confirm button.
+
+![desktop](uploads/84a7ce89326fcd9de966ef63b1307e3d/desktop.png)
 
 ************ links
 
