@@ -15,6 +15,7 @@ Afterwards, I worked on making the page responsive, a wheel does not make sense 
 I also added a wave on top which I created using a really interesting online tool which introduced me to SVG's.
 
 Then I worked on the confirm button to move to the desired feeling page and selecting emotions which highlights them and creates a small circle on the bottom of the selected category.
+
 I created an angular theme so I can change the colors more easily and mock service for the emotions so it does not get repeated in all pages.
 
 
