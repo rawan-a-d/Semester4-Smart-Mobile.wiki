@@ -9,7 +9,9 @@ We created personas and storyboard to better understand the problem and keep our
 
 We split into two teams to create two prototypes, I worked with Ranim on creating a prototype
 
-We discovered a lot of Adobe XD features:
+To use in the prototype, we created an avatar which explains the purpose of the app which the client found interesting.
+
+We discovered new Adobe XD features and limitations:
 
 Adding a video is not supported by default in Adobe so we had to find a plugin, which is called Anima.
 
@@ -25,6 +27,7 @@ Getting the wheel animation to work was difficult because it's new to us and we 
 
 I also looked into emotion recognition, and tried to find an Angular resource as we were going to use Angular for the project.
 We found resources with JavaScript, some of them worked some of them did not.
+
 It was interesting to learn how Emotion recognition works, and try to modify the code to suit our needs.
 We built it in many ways, using a camera, a live video and an image.
 
@@ -34,13 +37,20 @@ I firstly worked on displaying the emotions using stickman while Ranim was looki
 I gathered all the emotions along with their categories and displayed and designed them, even though the design (border, color, image...) is different, I found a way to unite them to avoid repeating the code over and over again.
 
 After I finished, I offered Ranim help as she was not able to find a way to create the categories wheel, however she created a vertical dragscroll to change the categories.
+
 I started researching, and at first it was difficult to find anything as I did not know how it is called, so I tried many terms such as wheel nav, wheel manu, wheel options, I found a few options but they were not quite right for our purpose so I kept going and  I found new terms radial menu and circular menu
 and using those I found more suitable options.
 I had to try a lot of them, some of them worked, most of them did not
+
 I ended up trying a wheel with four options which rotates entirely, I adjusted the code for it to have five options and had to rearrange the options/circles at different angles which took some time and I had to look into CSS positions and it finally worked.
-Afterwards, I worked on making the page responsive, a wheel doesn't make sense on a desktop so I went with another design for big screens using Ranim's dragscroll and redesigning it and adding buttons to move between categories.
+
+Afterwards, I worked on making the page responsive, a wheel does not make sense on a desktop so I went with another design for big screens using Ranim's dragscroll and redesigning it and adding buttons to move between categories.
+
 I also added a wave on top which I created using a really interesting online tool and that introduced me to SVG's.
+
 Then I worked on the confirm button to move to the desired feeling page and selecting emotions which highlights them and creates a small circle on the bottom of the selected category.
+
 I created an angular theme so I can change the colors more easily and mock service for the emotions so it does not get repeated in all pages.
+
 
 All in all, it was an interesting project and it was nice to work on a real life project with an actual client and I feel like I made a lot of progress and gained some new knowledge and insight.
