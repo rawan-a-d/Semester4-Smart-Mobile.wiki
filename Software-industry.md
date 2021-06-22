@@ -55,6 +55,9 @@ When the user is done with the selection, he/she can move to the next page (desi
 ************ links
 
 
+## A short video of the page I worked on (current feeling page): 
+![current_feeling_page](uploads/f452bd0b617a0c8337c5525b99e259c9/current_feeling_page.mp4)
+
 
 ## A short video to demonstrate our app: 
 ************ link
