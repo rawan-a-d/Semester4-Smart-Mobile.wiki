@@ -37,8 +37,7 @@ When an emotion is selected, it's highlighted by adding a shadow and adding a sm
 
 When the user is done with the selection, he/she can move to the next page (desired feeling) by pressing the confirm button.
 
-![mobile](uploads/5fcaf4140c8e5104b90522677938fdc1/mobile.png)
-<img src="uploads/5fcaf4140c8e5104b90522677938fdc1/mobile.png" width="100px">
+<img src="uploads/5fcaf4140c8e5104b90522677938fdc1/mobile.png" width="300px">
 
 * On Desktop and large screen
 
