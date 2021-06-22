@@ -1,0 +1,50 @@
+In the implementation phase, I started working with Ranim on the current emotion page.
+I firstly worked on displaying the emotions using stickman while Ranim was looking into resources to build the categories wheel.
+I gathered all the emotions along with their categories and displayed and designed them, even though the design (border, color, image...) is different, I found a way to unite them to avoid repeating the code over and over again.
+
+After I finished, I offered Ranim help as she was not able to find a way to create the categories wheel, however she created a vertical dragscroll to change the categories.
+
+I started researching, and at first it was difficult to find anything as I did not know how it is called, so I tried many terms such as wheel nav, wheel manu, wheel options, I found a few options but they were not quite right for our purpose so I kept going and  I found new terms radial menu and circular menu
+and using those I found more suitable options.
+I had to try a lot of them, some of them worked, most of them did not
+
+I ended up trying a wheel with four options which rotates entirely, I adjusted the code for it to have five options and had to rearrange the options/circles at different angles which took some time and I had to look into CSS positions and it finally worked.
+
+Afterwards, I worked on making the page responsive, a wheel does not make sense on a desktop so I went with another design for big screens using Ranim's dragscroll and redesigning it and adding buttons to move between categories.
+
+I also added a wave on top which I created using a really interesting online tool which introduced me to SVG's.
+
+Then I worked on the confirm button to move to the desired feeling page and selecting emotions which highlights them and creates a small circle on the bottom of the selected category.
+
+I created an angular theme so I can change the colors more easily and mock service for the emotions so it does not get repeated in all pages.
+
+
+## Link of our app: 
+https://git.fhict.nl/I425575/sounding-bodies-group-3
+
+
+## I worked on the following:
+### Current feeling page where a user can:
+* On mobile screen:
+Choose a category using the wheel, then choose one or more sub emotions.
+
+When an emotion is selected, it's highlighted by adding a shadow and adding a small circle of the category at the bottom of the screen so the user can keep track of what he/she selected.
+
+When the user is done with the selection, he/she can move to the next page (desired feeling) by pressing the confirm button.
+
+
+* On Desktop and large screen
+Choose a category using the vertical dragscroll, a user can move between categories either by dragging or clicking the previous, next buttons.
+
+Choose one or more sub emotions.
+
+When an emotion is selected, it's highlighted by adding a shadow and adding a small circle of the category at the bottom of the screen so the user can keep track of what he/she selected.
+
+When the user is done with the selection, he/she can move to the next page (desired feeling) by pressing the confirm button.
+
+************ links
+
+
+## A short video to demonstrate our app: 
+************
+
