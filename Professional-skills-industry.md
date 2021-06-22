@@ -22,10 +22,12 @@ I played around with the design, aimed for a smooth easy to use app.
 After we received the document from the client, we realized that emotions are grouped by a category so we needed a way to do that which goes with our current design, so we created the wheel.
 Getting the wheel animation to work was difficult because it's new to us and we had to look into how it works.
 
+
 I also looked into emotion recognition, and tried to find an Angular resource as we were going to use Angular for the project.
 We found resources with JavaScript, some of them worked some of them did not.
 It was interesting to learn how Emotion recognition works, and try to modify the code to suit our needs.
 We built it in many ways, using a camera, a live video and an image.
+
 
 In the implementation phase, I started working with Ranim on the current emotion page.
 I firstly worked on displaying the emotions using stickman while Ranim was looking into resources to build the categories wheel.
