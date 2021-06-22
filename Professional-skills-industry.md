@@ -8,13 +8,15 @@ We started by researching and looked into trends and found some interesting feat
 We created personas and storyboard to better understand the problem and keep our focus on the user.
 
 We split into two teams to create two prototypes, I worked with Ranim on creating a prototype
-We discovered a lot of Adobe XD features:
-Adding a video is not supported by default in Adobe so we had to find a plugin, which is called Anima.
-How to create an animation by creating multiple pages and then choosing the type of the animation, we also learned that you can create a loading animation by moving from a page to another after a certain amount of time.
-I struggled at first to find an interesting and somewhat new design idea, but I started to do some research, look into other apps for inspiration
-and tried to find something which could represent emotions other than words, and luckily I found the stickman 
 
-Along with a suiting color and the emotion, it looked great
+We discovered a lot of Adobe XD features:
+
+Adding a video is not supported by default in Adobe so we had to find a plugin, which is called Anima.
+
+How to create an animation by creating multiple pages and then choosing the type of the animation, we also learned that you can create a loading animation by moving from a page to another after a certain amount of time.
+
+I struggled at first to find an interesting and somewhat new design idea, but I started to do some research, look into other apps for inspiration
+and tried to find something which could represent emotions other than words, and luckily I found the stickman. along with a suiting color and the emotion, it looked great
 I played around with the design, aimed for a smooth easy to use app.
 
 After we received the document from the client, we realized that emotions are grouped by a category so we needed a way to do that which goes with our current design, so we created the wheel.
@@ -28,6 +30,7 @@ We built it in many ways, using a camera, a live video and an image.
 In the implementation phase, I started working with Ranim on the current emotion page.
 I firstly worked on displaying the emotions using stickman while Ranim was looking into resources to build the categories wheel.
 I gathered all the emotions along with their categories and displayed and designed them, even though the design (border, color, image...) is different, I found a way to unite them to avoid repeating the code over and over again.
+
 After I finished, I offered Ranim help as she was not able to find a way to create the categories wheel, however she created a vertical dragscroll to change the categories.
 I started researching, and at first it was difficult to find anything as I did not know how it is called, so I tried many terms such as wheel nav, wheel manu, wheel options, I found a few options but they were not quite right for our purpose so I kept going and  I found new terms radial menu and circular menu
 and using those I found more suitable options.
