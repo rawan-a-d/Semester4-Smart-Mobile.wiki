@@ -10,7 +10,7 @@ I had to try a lot of them, some of them worked, most of them did not
 
 I ended up trying a wheel with four options which rotates entirely, I adjusted the code for it to have five options and had to rearrange the options/circles at different angles which took some time and I had to look into CSS positions and it finally worked.
 
-I also had to figure out how to display just half the wheel on the top of the screen and how to prevent it from creating a scrollbar and only focus on the middle part even though its width is bigger than the width of the screen size.
+I also had to figure out how to display just half of the wheel on the top of the screen and how to prevent it from creating a scrollbar and only focus on the middle part even though its width is bigger than the width of the screen size.
 
 Afterwards, I worked on making the page responsive, a wheel does not make sense on a desktop so I went with another design for big screens using Ranim's dragscroll and redesigning it and adding buttons to move between categories.
 
