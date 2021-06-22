@@ -19,13 +19,18 @@ Then I worked on the confirm button to move to the desired feeling page and sele
 I created an angular theme so I can change the colors more easily and mock service for the emotions so it does not get repeated in all pages.
 
 
+
 ## Link of our app: 
 https://git.fhict.nl/I425575/sounding-bodies-group-3
 
 
+
 ## I worked on the following:
+
 ### Current feeling page where a user can:
+
 * On mobile screen:
+
 Choose a category using the wheel, then choose one or more sub emotions.
 
 When an emotion is selected, it's highlighted by adding a shadow and adding a small circle of the category at the bottom of the screen so the user can keep track of what he/she selected.
@@ -34,6 +39,7 @@ When the user is done with the selection, he/she can move to the next page (desi
 
 
 * On Desktop and large screen
+
 Choose a category using the vertical dragscroll, a user can move between categories either by dragging or clicking the previous, next buttons.
 
 Choose one or more sub emotions.
@@ -45,6 +51,6 @@ When the user is done with the selection, he/she can move to the next page (desi
 ************ links
 
 
+
 ## A short video to demonstrate our app: 
 ************
-
