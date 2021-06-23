@@ -42,7 +42,7 @@ I started researching, and at first it was difficult to find anything as I did n
 and using those I found more suitable options.
 I had to try a lot of them, some of them worked, most of them did not
 
-I ended up trying a wheel with four options which rotates entirely, I adjusted the code for it to have five options and had to rearrange the options/circles at different angles which took some time and I had to look into CSS positions and it finally worked.
+I ended up trying a wheel with four options which rotates entirely, I adjusted the code for it to have five options and had to rearrange the options/circles at different angles and that took some time and I had to look into CSS positions which was a concept I was not completely comfortable with and it finally worked.
 
 I also had to figure out how to display just half of the wheel on the top of the screen and how to prevent it from creating a scrollbar and only focus on the middle part even though its width is bigger than the width of the screen size.
 
