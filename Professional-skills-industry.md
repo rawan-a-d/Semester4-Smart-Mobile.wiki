@@ -18,11 +18,11 @@ Adding a video is not supported by default in Adobe so we had to find a plugin, 
 How to create an animation by creating multiple pages and then choosing the type of the animation, we also learned that you can create a loading animation by moving from a page to another after a certain amount of time.
 
 I struggled at first to find an interesting and somewhat new design idea, but I started to do some research, look into other apps for inspiration
-and tried to find something which could represent emotions other than words, and luckily I found the stickman. along with a suiting color and the emotion, it looked great
+and tried to find something which could represent emotions other than words, and luckily I found the stickman. along with a suiting color and the emotion, it looked great.
 I played around with the design, aimed for a smooth easy to use app.
 
 After we received the document from the client, we realized that emotions are grouped by a category so we needed a way to do that which goes with our current design, so we created the wheel.
-Getting the wheel animation to work was difficult because it's new to us and we had to look into how it works.
+Getting the wheel animation to work was difficult because it is new to us and we had to look into how it works with Adobe XD.
 
 
 I also looked into emotion recognition, and tried to find an Angular resource as we were going to use Angular for the project.
