@@ -9,4 +9,4 @@ With the image, you can choose an image and upload it and see the predictions as
 
 It was interesting to learn how Emotion recognition works, and try to modify the code to suit our needs.
 
-******* link
+https://git.fhict.nl/I407847/emotion-recognition
