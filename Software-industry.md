@@ -61,7 +61,7 @@ When the user is done with the selection, he/she can move to the next page (desi
 
 ## A short video of the page I worked on (current feeling page): 
 ![current_feeling_page2](uploads/369ce857e00f860cbc8954b43e5b8e5f/current_feeling_page2.mp4)
-
+![Sample Video](uploads/369ce857e00f860cbc8954b43e5b8e5f/current_feeling_page2.mp4)
 
 ## A short video to demonstrate our app: 
 ************ link
