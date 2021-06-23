@@ -20,7 +20,7 @@ Then I worked on the confirm button to move to the desired feeling page and sele
 
 I created an angular theme so I can change the colors more easily and mock service for the emotions so it does not get repeated in all pages.
 
-
+I also created an animation for the wheel when the user opens the page to indicate that it is a rotatable wheel and a fade in/out animation for the emotions.
 
 ## Link of our app: 
 https://git.fhict.nl/I425575/sounding-bodies-group-3
@@ -32,6 +32,8 @@ https://git.fhict.nl/I425575/sounding-bodies-group-3
 ### Current feeling page where a user can:
 
 * On mobile screen:
+
+When the user opens the page, the wheel rotates to indicate that it is a rotatable wheel.
 
 Choose a category using the wheel, then choose one or more sub emotions.
 
@@ -58,7 +60,6 @@ When the user is done with the selection, he/she can move to the next page (desi
 
 
 ## A short video of the page I worked on (current feeling page): 
-![current_feeling_page](uploads/f452bd0b617a0c8337c5525b99e259c9/current_feeling_page.mp4)
 
 
 ## A short video to demonstrate our app: 
