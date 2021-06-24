@@ -56,7 +56,22 @@ When the user is done with the selection, he/she can move to the next page (desi
 <img src="uploads/84a7ce89326fcd9de966ef63b1307e3d/desktop.png" width="700px">
 
 
-************ links
+### links of what I worked on
+
+* Angular theme:
+
+A theme file is a Sass file that calls Angular Material Sass mixins to output color and typography CSS styles.
+
+(https://git.fhict.nl/I425575/sounding-bodies-group-3/-/blob/main/src/theme.scss)
+
+* Current feeling page which include categories wheel, dragscroll and emotions:
+
+https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/current-feeling
+
+* Classes to represent Emotion and EmotionCategory:
+
+https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/models
+
 
 
 ## A short video of the page I worked on (current feeling page): 
