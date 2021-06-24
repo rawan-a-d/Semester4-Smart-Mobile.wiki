@@ -25,7 +25,7 @@ After we received the document from the client, we realized that emotions are gr
 Getting the wheel animation to work was difficult because it is new to us and we had to look into how it works with Adobe XD.
 
 
-I also looked into emotion recognition, and tried to find an Angular resource as we were going to use Angular for the project.
+I also looked into emotion recognition with Ranim, and tried to find an Angular resource as we were going to use Angular for the project.
 We found resources with JavaScript, some of them worked some of them did not.
 
 It was interesting to learn how Emotion recognition works, and try to modify the code to suit our needs.
