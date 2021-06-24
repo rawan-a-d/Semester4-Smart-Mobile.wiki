@@ -62,7 +62,7 @@ When the user is done with the selection, he/she can move to the next page (desi
 
 A theme file is a Sass file that calls Angular Material Sass mixins to output color and typography CSS styles.
 
-(https://git.fhict.nl/I425575/sounding-bodies-group-3/-/blob/main/src/theme.scss)
+https://git.fhict.nl/I425575/sounding-bodies-group-3/-/blob/main/src/theme.scss
 
 * Current feeling page which includes categories wheel, dragscroll and emotions:
 
