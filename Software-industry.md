@@ -85,4 +85,4 @@ https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/models
 
 
 ## A short video to demonstrate our app: 
-************ link
+https://www.youtube.com/watch?v=EX2ZjZFWpF8
