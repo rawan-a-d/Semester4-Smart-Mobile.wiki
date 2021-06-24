@@ -64,9 +64,15 @@ A theme file is a Sass file that calls Angular Material Sass mixins to output co
 
 (https://git.fhict.nl/I425575/sounding-bodies-group-3/-/blob/main/src/theme.scss)
 
-* Current feeling page which include categories wheel, dragscroll and emotions:
+* Current feeling page which includes categories wheel, dragscroll and emotions:
 
 https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/current-feeling
+
+https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/current-feeling/categories
+
+https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/current-feeling/dragscroll
+
+https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/current-feeling/emotions
 
 * Classes to represent Emotion and EmotionCategory:
 
