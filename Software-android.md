@@ -11,7 +11,7 @@ Other than that, figuring out how to compare timestamps in Firebase and which ty
 Working with a NoSQL database was new to me, I needed to figure out how to set it up and think of what kind of data I need to retrieve from the start.
 
 Here is a link of our app:
-https://git.fhict.nl/I407847/medtracker
+https://github.com/rawan-a-d/MedTracker
 
 and a short video to demonstrate it:
 https://www.youtube.com/watch?v=ZgScD4_8uI8
