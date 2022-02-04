@@ -23,7 +23,7 @@ I created an angular theme so I can change the colors more easily and mock servi
 I also created an animation for the wheel when the user opens the page to indicate that it is a rotatable wheel and a fade in/out animation for the emotions.
 
 ## Link of our app: 
-https://git.fhict.nl/I425575/sounding-bodies-group-3
+https://github.com/rawan-a-d/Sounding-Bodies
 
 
 
@@ -62,21 +62,21 @@ When the user is done with the selection, he/she can move to the next page (desi
 
 A theme file is a Sass file that calls Angular Material Sass mixins to output color and typography CSS styles.
 
-https://git.fhict.nl/I425575/sounding-bodies-group-3/-/blob/main/src/theme.scss
+https://github.com/rawan-a-d/Sounding-Bodies/blob/main/src/theme.scss
 
 * Current feeling page which includes categories wheel, dragscroll and emotions:
 
-https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/current-feeling
+https://github.com/rawan-a-d/Sounding-Bodies/tree/main/src/app/current-feeling
 
-https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/current-feeling/categories
+https://github.com/rawan-a-d/Sounding-Bodies/tree/main/src/app/current-feeling/categories
 
-https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/current-feeling/dragscroll
+https://github.com/rawan-a-d/Sounding-Bodies/tree/main/src/app/current-feeling/dragscroll
 
-https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/current-feeling/emotions
+https://github.com/rawan-a-d/Sounding-Bodies/tree/main/src/app/current-feeling/emotions
 
 * Classes to represent Emotion and EmotionCategory:
 
-https://git.fhict.nl/I425575/sounding-bodies-group-3/-/tree/main/src/app/models
+https://github.com/rawan-a-d/Sounding-Bodies/tree/main/src/app/models
 
 
 
