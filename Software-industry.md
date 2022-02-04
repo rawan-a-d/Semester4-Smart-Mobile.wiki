@@ -41,7 +41,7 @@ When an emotion is selected, it's highlighted by adding a shadow and adding a sm
 
 When the user is done with the selection, he/she can move to the next page (desired feeling) by pressing the confirm button.
 
-<img src="uploads/5fcaf4140c8e5104b90522677938fdc1/mobile.png" width="360px">
+![mobile](https://user-images.githubusercontent.com/27498593/152593368-a05d1052-5ac3-4d8a-a8f3-3c794aba64e6.png)
 
 * On Desktop and large screen
 
@@ -53,8 +53,7 @@ When an emotion is selected, it's highlighted by adding a shadow and adding a sm
 
 When the user is done with the selection, he/she can move to the next page (desired feeling) by pressing the confirm button.
 
-<img src="uploads/84a7ce89326fcd9de966ef63b1307e3d/desktop.png" width="700px">
-
+![desktop](https://user-images.githubusercontent.com/27498593/152593384-64834e31-efb5-4caf-845c-4e596e3d8559.png)
 
 ### links of what I worked on
 
@@ -81,7 +80,8 @@ https://github.com/rawan-a-d/Sounding-Bodies/tree/main/src/app/models
 
 
 ## A short video of the page I worked on (current feeling page): 
-![https://user-images.githubusercontent.com/27498593/152590534-035c96cf-4b6d-485f-b8f9-ee19751d8ac5.mp4](https://user-images.githubusercontent.com/27498593/152590534-035c96cf-4b6d-485f-b8f9-ee19751d8ac5.mp4)
+https://user-images.githubusercontent.com/27498593/152591390-5154aa62-9ba2-4561-b646-6c3043ab682e.mp4
+
 
 
 ## A short video to demonstrate our app: 
