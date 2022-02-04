@@ -12,16 +12,16 @@ I also tried to create drag and drop to move tasks between the categories, but u
 I found iOS development to be somewhat easier than Android and you can accomplish a lot using a few lines of code. I also liked the fact that you can extract and reuse components as well as design.
 
 Here is the link of our app:
-https://git.fhict.nl/I344446/cotask
+https://github.com/rawan-a-d/CoTask
 
 I mainly worked on the following:
-- ContentView (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Views/ContentView.swift)
-- TaskItemView (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Views/TaskItemView.swift)
-- TaskDetailsView: Moving tasks between Today and Upcoming (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Views/TaskDetailsView.swift)
-- (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Models/Period.swift)
-- (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Resources/Shapes/HorizontalLineShape.swift)
-- (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Utilities/ViewModifiers/PrimaryButton.swift)
-- (https://git.fhict.nl/I344446/cotask/-/blob/master/CoTask/Utilities/Extensions/ColorExtension.swift)
+- ContentView (https://github.com/rawan-a-d/CoTask/blob/master/CoTask/Views/ContentView.swift)
+- TaskItemView (https://github.com/rawan-a-d/CoTask/blob/master/CoTask/Views/TaskItemView.swift)
+- TaskDetailsView: Moving tasks between Today and Upcoming (https://github.com/rawan-a-d/CoTask/blob/master/CoTask/Views/TaskDetailsView.swift)
+- (https://github.com/rawan-a-d/CoTask/blob/master/CoTask/Models/Period.swift)
+- (https://github.com/rawan-a-d/CoTask/blob/master/CoTask/Resources/Shapes/HorizontalLineShape.swift)
+- (https://github.com/rawan-a-d/CoTask/blob/master/CoTask/Utilities/ViewModifiers/PrimaryButton.swift)
+- (https://github.com/rawan-a-d/CoTask/blob/master/CoTask/Utilities/Extensions/ColorExtension.swift)
 
 
 and a short video to demonstrate it:
