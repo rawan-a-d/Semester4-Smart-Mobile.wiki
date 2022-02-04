@@ -81,7 +81,7 @@ https://github.com/rawan-a-d/Sounding-Bodies/tree/main/src/app/models
 
 
 ## A short video of the page I worked on (current feeling page): 
-![current_feeling_page2](uploads/369ce857e00f860cbc8954b43e5b8e5f/current_feeling_page2.mp4)
+![current_feeling_page2](https://user-images.githubusercontent.com/27498593/152590534-035c96cf-4b6d-485f-b8f9-ee19751d8ac5.mp4)
 
 
 ## A short video to demonstrate our app: 
