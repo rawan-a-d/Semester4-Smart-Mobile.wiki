@@ -7,84 +7,84 @@ I also deployed the backend and database to Heroku, and the frontend to FileZill
 Working with Heroku was interesting but took some time as the documentation is confusing and the errors are not always clear but at the end I got it working.
 
 ## Links of our app: 
-https://git.fhict.nl/I407847/wheretonow 
+https://github.com/rawan-a-d/WhereToNow-Client
 
-https://git.fhict.nl/I344446/wheretonow-server 
+https://github.com/rawan-a-d/WhereToNow
 
 
 ## I mainly worked on the following:
 ### Home:
 
-Home page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/home)
+Home page (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/home)
 
-Search trip page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/home/search-trip)
+Search trip page (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/home/search-trip)
 
-Trips page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/home/trips)
+Trips page (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/home/trips)
 
-SOS page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/sos)
+SOS page (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/sos)
 
-SOS confirmation page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/sos/sos-confirmation)
+SOS confirmation page (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/sos/sos-confirmation)
 
 
 ### Trips:
 
-Trip Controller (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/controller/TripController.java)
+Trip Controller (https://github.com/rawan-a-d/WhereToNow/blob/master/src/main/java/service/controller/TripController.java)
 
-Trips page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/home/trips)
+Trips page (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/home/trips)
 
-Trip repository (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/TripRepository.java)
+Trip repository (https://github.com/rawan-a-d/WhereToNow/blob/master/src/main/java/service/repository/TripRepository.java)
 
-Trip resources (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/resources/TripResources.java)
+Trip resources (https://github.com/rawan-a-d/WhereToNow/blob/master/src/main/java/service/resources/TripResources.java)
 
-Trip class (https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/model/Trip.java)
+Trip class (https://github.com/rawan-a-d/WhereToNow/blob/master/src/main/java/service/model/Trip.java)
 
-Trip class (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/classes/Trip.ts)
+Trip class (https://github.com/rawan-a-d/WhereToNow-Client/blob/master/src/app/classes/Trip.ts)
 
-User Data Transfer Object class (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/classes/DTO/UserDTO.ts)
+User Data Transfer Object class (https://github.com/rawan-a-d/WhereToNow-Client/blob/master/src/app/classes/DTO/UserDTO.ts)
 
 
 ### Navbar:
 
-Navbar (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/navbar)
+Navbar (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/navbar)
 
 
 ### Not found:
 
 This page will be shown if the user requested a url which is not available
 
-Not found page (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/not-found)
+Not found page (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/not-found)
 
 
 ### Services and Routing:
 
 The services are responsible for contacting the server and getting the data back to the components
 
-Data service (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/services/data)
+Data service (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/services/data)
 
-Trip service (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/services/trip)
+Trip service (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/services/trip)
 
-Voice recognition service (https://git.fhict.nl/I407847/wheretonow/-/tree/master/src/app/services/voice-recognition)
+Voice recognition service (https://github.com/rawan-a-d/WhereToNow-Client/tree/master/src/app/services/voice-recognition)
 
-Routing module (https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/app/app-routing.module.ts)
+Routing module (https://github.com/rawan-a-d/WhereToNow-Client/blob/master/src/app/app-routing.module.ts)
 
 
 ### Angular theme:
 
 A theme file is a Sass file that calls Angular Material Sass mixins to output color and typography CSS styles.
 
-(https://git.fhict.nl/I407847/wheretonow/-/blob/master/src/theme.scss)
+(https://github.com/rawan-a-d/WhereToNow-Client/blob/master/src/theme.scss)
 
 
 ### JDBC repository 
 
 Database connection class
 
-(https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/JDBCRepository.java)
+(https://github.com/rawan-a-d/WhereToNow/blob/master/src/main/java/service/repository/JDBCRepository.java)
 
 
 ### Database Exception 
 
-(https://git.fhict.nl/I344446/wheretonow-server/-/blob/master/src/main/java/service/repository/WhereToNowDatabaseException.java)
+(https://github.com/rawan-a-d/WhereToNow/blob/master/src/main/java/service/repository/WhereToNowDatabaseException.java)
 
 
 ### Deployed web app
